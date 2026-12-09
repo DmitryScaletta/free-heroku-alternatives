@@ -15,6 +15,7 @@ See also [free database services](https://github.com/DmitryScaletta/free-databas
 | fl0.com      | 24h  | No  | invite-only    | 256MB | 1GB?   | Yes  | 5GB           | Yes | Yes |
 | Koyeb.com    | 1h   | Yes |                | 512MB | 2GB    | Yes  | 100GB         | Yes | Yes |
 | WispByte.com | 30d  | No  | no https       | 512MB | 1GB    | Yes  | ?             | No* | Yes |
+| redu.cloud   | No   | Yes* | 1 VM + 1 DB    | 2GB   | 10GB   | Yes  | 5GB/month     |     |     |
 
 \* See information below
 
@@ -214,3 +215,14 @@ See also [free database services](https://github.com/DmitryScaletta/free-databas
 ]
 ```
 </details>
+
+## redu.cloud
+
+[Free tier](https://redu.cloud/free) | [Free virtual machine](https://redu.cloud/free-virtual-machine) | [Free PostgreSQL](https://redu.cloud/free-postgresql)
+
+* One always-on Ubuntu VM: 1 vCPU, 2 GB RAM, 10 GB disk. It does not sleep when idle
+* One PostgreSQL database on its own always-on VM (1 vCPU, 1 GB RAM, 2 GB storage), on a private network
+* Created and run over MCP by an AI agent (Claude Code, Codex, Cursor); published over HTTPS at a redu.cloud address or your own domain
+* No card to sign up; add a card within 7 days, or the free resources are deleted
+* 5 GB of outgoing traffic a month
+* One free tier per account, subject to available capacity
