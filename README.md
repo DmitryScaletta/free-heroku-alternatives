@@ -15,6 +15,7 @@ See also [free database services](https://github.com/DmitryScaletta/free-databas
 | fl0.com      | 24h  | No  | invite-only    | 256MB | 1GB?   | Yes  | 5GB           | Yes | Yes |
 | Koyeb.com    | 1h   | Yes |                | 512MB | 2GB    | Yes  | 100GB         | Yes | Yes |
 | WispByte.com | 30d  | No  | no https       | 512MB | 1GB    | Yes  | ?             | No* | Yes |
+| Simafri.com  | No*  | No  | waitlist*      | 512MB | 5GB    | Yes  | 2MB/s cap*    | Yes | No  |
 
 \* See information below
 
@@ -214,3 +215,13 @@ See also [free database services](https://github.com/DmitryScaletta/free-databas
 ]
 ```
 </details>
+
+## Simafri.com
+
+[Free VPS](https://www.simafri.com/en/free-vps/) | [Terms](https://www.simafri.com/en/terms/simafri-vps-special-terms/#vps-gratuit)
+
+* A VPS (unprivileged LXC container), not a PaaS: root SSH, deploy with Docker or by hand
+* 0.5 vCPU, 512MB RAM + 1GB swap, 5GB NVMe, public IPv6, websites served over IPv4 on HTTP/HTTPS
+* No sleep: kept as long as the home page links to Simafri and to a free Markleex page (rel="sponsored")
+* One VPS per domain name, proven by a TXT record; waiting list, new places every day
+* Speed capped at 2MB/s, outbound port 25 closed
