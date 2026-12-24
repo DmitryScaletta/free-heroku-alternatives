@@ -16,6 +16,7 @@ See also [free database services](https://github.com/DmitryScaletta/free-databas
 | Koyeb.com    | 1h   | Yes |                | 512MB | 2GB    | Yes  | 100GB         | Yes | Yes |
 | WispByte.com | 30d  | No  | no https       | 512MB | 1GB    | Yes  | ?             | No* | Yes |
 | Simafri.com  | No*  | No  | waitlist*      | 512MB | 5GB    | Yes  | 2MB/s cap*    | Yes | No  |
+| zeprun.dev   | 1h   | No  | 1 app          | 512MB | 2GB    | Yes  | 30GB          | Yes | Yes |
 
 \* See information below
 
@@ -225,3 +226,14 @@ See also [free database services](https://github.com/DmitryScaletta/free-databas
 * No sleep: kept as long as the home page links to Simafri and to a free Markleex page (rel="sponsored")
 * One VPS per domain name, proven by a TXT record; waiting list, new places every day
 * Speed capped at 2MB/s, outbound port 25 closed
+
+## zeprun.dev
+
+[Pricing](https://zeprun.dev/pricing/) | [Guides](https://zeprun.dev/guides/)
+
+* 1 app: 0.5 vCPU, 512MB RAM, 2GB of persistent disk, 30GB of traffic per month
+* Deploys a Dockerfile from GitHub or a ZIP file, or a public Docker image
+* Has Postgres, MySQL, Redis. A database shares the RAM and the disk of the app
+* Custom domains with HTTPS
+* Sleeps after 60 minutes without requests, wakes up on the next request
+* No backups on the free plan. Outbound connections only to websites, APIs and mail providers
