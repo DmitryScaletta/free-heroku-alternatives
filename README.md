@@ -16,6 +16,7 @@ See also [free database services](https://github.com/DmitryScaletta/free-databas
 | Koyeb.com    | 1h   | Yes |                | 512MB | 2GB    | Yes  | 100GB         | Yes | Yes |
 | WispByte.com | 30d  | No  | no https       | 512MB | 1GB    | Yes  | ?             | No* | Yes |
 | Simafri.com  | No*  | No  | waitlist*      | 512MB | 5GB    | Yes  | 2MB/s cap*    | Yes | No  |
+| ACLClouds.com | 4d* | No | bots only*    | 315MB | 715MB  | Yes  | ?             | No  | No* |
 
 \* See information below
 
@@ -225,3 +226,13 @@ See also [free database services](https://github.com/DmitryScaletta/free-databas
 * No sleep: kept as long as the home page links to Simafri and to a free Markleex page (rel="sponsored")
 * One VPS per domain name, proven by a TXT record; waiting list, new places every day
 * Speed capped at 2MB/s, outbound port 25 closed
+
+## ACLClouds.com
+
+[Main Page](https://aclclouds.com/en/bots) | [Telegram bot guide](https://aclclouds.com/en/blog/host-telegram-bot-free-tutorial)
+
+* Made for Discord and Telegram bots, not for websites
+* No sleep on inactivity, but the free plan must be renewed by hand every 4 days. Otherwise, the bot is suspended until the next renewal
+* 1 free bot per account, 0.25 vCPU
+* Free options: Node.js, Python. Other runtimes and MariaDB are paid
+* A GitHub repository can be imported, but new commits are not deployed automatically
