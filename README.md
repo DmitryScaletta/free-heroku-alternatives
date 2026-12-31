@@ -7,15 +7,15 @@ This comparison describes only free tiers of these services.
 See also [free database services](https://github.com/DmitryScaletta/free-database-services)
 
 | | <sub>Shutdown for Inactivity</sub> | <sub>Credit Card Required</sub> | <sub>Free Tier Limits</sub> | <sub>RAM</sub> | <sub>Disk Space</sub> | <sub>Disk Write Access</sub> | <sub>Network Bandwidth</sub> | <sub>Docker-file</sub> | <sub>GitHub Integra-tion</sub> |
-| ------------ | ---- | --- | -------------- | ----- | ------ | ---- | ------------- | --- | --- |
-| fly.io       | No   | Yes | $5*            | 512MB* | $0.15/GB | Yes | $0.02/GB*    | Yes | Yes |
-| Railway.app  | No   | Yes | $5*            | 512MB | 1GB    |      | $0.10/GB      | Yes | Yes |
-| render.com   | 15m  | No  | 750 hours      | 512MB |        | No   | 100GB         | Yes | Yes |
-| glitch.com   | 5m   | No  | 1000 hours     | 512MB | 200MB* | Yes  | 4000 req/hour | No  |     | 
-| fl0.com      | 24h  | No  | invite-only    | 256MB | 1GB?   | Yes  | 5GB           | Yes | Yes |
-| Koyeb.com    | 1h   | Yes |                | 512MB | 2GB    | Yes  | 100GB         | Yes | Yes |
-| WispByte.com | 30d  | No  | no https       | 512MB | 1GB    | Yes  | ?             | No* | Yes |
-| Simafri.com  | No*  | No  | waitlist*      | 512MB | 5GB    | Yes  | 2MB/s cap*    | Yes | No  |
+| ------------ | ---- | --- | -------------- | ------ | -------- | --- | ------------- | --- | --- |
+| fly.io       | No   | Yes | $5*            | 512MB* | $0.15/GB | Yes | $0.02/GB*     | Yes | Yes |
+| Railway.app  | No   | Yes | $5*            | 512MB  | 1GB      |     | $0.10/GB      | Yes | Yes |
+| render.com   | 15m  | No  | 750 hours      | 512MB  |          | No  | 100GB         | Yes | Yes |
+| glitch.com   | 5m   | No  | 1000 hours     | 512MB  | 200MB*   | Yes | 4000 req/hour | No  |     | 
+| fl0.com      | 24h  | No  | invite-only    | 256MB  | 1GB?     | Yes | 5GB           | Yes | Yes |
+| Koyeb.com    | 1h   | Yes |                | 512MB  | 2GB      | Yes | 100GB         | Yes | Yes |
+| WispByte.com | 30d  | No  | no https       | 512MB  | 1GB      | Yes | ?             | No* | Yes |
+| Simafri.com  | No*  | No  | waitlist*      | 512MB  | 5GB      | Yes | 2MB/s cap*    | Yes | No  |
 
 \* See information below
 
