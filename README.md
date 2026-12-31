@@ -16,6 +16,7 @@ See also [free database services](https://github.com/DmitryScaletta/free-databas
 | Koyeb.com    | 1h   | Yes |                | 512MB  | 2GB      | Yes | 100GB         | Yes | Yes |
 | WispByte.com | 30d  | No  | no https       | 512MB  | 1GB      | Yes | ?             | No* | Yes |
 | Simafri.com  | No*  | No  | waitlist*      | 512MB  | 5GB      | Yes | 2MB/s cap*    | Yes | No  |
+| Zinn Deploy  | 30m  | No  | 1 app*         | 512MB  | 1GB      | Yes | 10GB          | Yes | Yes |
 
 \* See information below
 
@@ -226,3 +227,16 @@ See also [free database services](https://github.com/DmitryScaletta/free-databas
 * No sleep: kept as long as the home page links to Simafri and to a free Markleex page (rel="sponsored")
 * One VPS per domain name, proven by a TXT record; waiting list, new places every day
 * Speed capped at 2MB/s, outbound port 25 closed
+
+## Zinn Deploy
+
+[Main Page](https://zinndeploy.com/) | [Pricing](https://zinndeploy.com/pricing) | [Free plan questions](https://zinndeploy.com/faq)
+
+* 1 free app per account, any stack, commercial use allowed; credit card is not required
+* 0.25 vCPU, 512MB RAM, 1GB volume for files
+* 10GB of bandwidth, 1.5 million requests and 150 deploys a month
+* Sleeps after 30 minutes without visitors
+* From 90% of the monthly traffic the app is slowed down, at 100% it is paused until the next month
+* One free PostgreSQL database per account, up to 1GB (a waiting line when all places are taken)
+* Address on zinndeploy.app with HTTPS; your own domain needs a paid plan
+* Free apps run in Germany only
