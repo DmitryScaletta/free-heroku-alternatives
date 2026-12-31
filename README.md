@@ -8,7 +8,7 @@ See also [free database services](https://github.com/DmitryScaletta/free-databas
 
 | | <sub>Shutdown for Inactivity</sub> | <sub>Credit Card Required</sub> | <sub>Free Tier Limits</sub> | <sub>RAM</sub> | <sub>Disk Space</sub> | <sub>Disk Write Access</sub> | <sub>Network Bandwidth</sub> | <sub>Docker-file</sub> | <sub>GitHub Integra-tion</sub> |
 | ------------ | ---- | --- | -------------- | ----- | ------ | ---- | ------------- | --- | --- |
-| fly.io       | No   | Yes |                | 256MB | 3GB    | Yes  | 160GB         | Yes | No  |
+| fly.io       | No   | Yes | $5*            | 512MB* | $0.15/GB | Yes | $0.02/GB*    | Yes | Yes |
 | Railway.app  | No   | Yes | $5*            | 512MB | 1GB    |      | $0.10/GB      | Yes | Yes |
 | render.com   | 15m  | No  | 750 hours      | 512MB |        | No   | 100GB         | Yes | Yes |
 | glitch.com   | 5m   | No  | 1000 hours     | 512MB | 200MB* | Yes  | 4000 req/hour | No  |     | 
@@ -21,13 +21,14 @@ See also [free database services](https://github.com/DmitryScaletta/free-databas
 
 ## fly.io
 
-[Pricing](https://fly.io/docs/about/pricing/) | [About Free Postgres](https://fly.io/docs/reference/postgres/#about-free-postgres-on-fly) | [Deployment](https://fly.io/docs/app-guides/continuous-deployment-with-github-actions/#speed-run-your-way-to-continuous-deployment)
+[Pricing](https://fly.io/pricing) | [Deployment](https://docs.fly.io/launch/continuous-deployment-with-github-actions)
 
-* Up to 3 shared-cpu-1x 256mb VMs
-* Free Postgres
-  * single node, 3gb volume (single database)
-  * 2x1gb volumes (database in two regions, or a primary and replica in the same region)
-  * 3x1gb volumes (database in three regions)
+* $5 of usage every month, credit card is required
+* Up to 3 Machines and 3 Sprites, 1 user
+* $5 covers one 512MB machine running 24/7 ($4.39/month in Ashburn, other regions cost more)
+* Bandwidth is $0.02/GB in North America and Europe, more in other regions
+* Postgres is $4/month and comes out of the $5
+* After the $5 is used, apps keep running and you pay for usage
 
 ## Railway.app
 
